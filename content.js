@@ -13,7 +13,9 @@ window.PROFILE = {
   ],
   courses:[{name:'Object-Oriented Programming and Modeling',description:'Java programming and the transition from requirements to UML models.'},{name:'Advanced Algorithms',description:'Complexity analysis, data structures and algorithmic problem-solving.'}],
   // Add people only with permission; an empty list does not assert that no team exists.
-  team:[],
+  team:[
+    {name: 'Aya Habiballah'}
+  ],
   // Add verified live calls as {title, level, description, deadline, url}; keep [] when none are confirmed.
   positions:[]
 };
