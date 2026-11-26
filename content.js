@@ -15,7 +15,7 @@ window.PROFILE = {
   // Add people only with permission; an empty list does not assert that no team exists.
   team:[
     {name: 'Meryam Elmouhtadi'},
-    {name: 'Aya Habiballah'},
+    {name: 'Aya Habiballah'}, 
     {name: 'Hiba Habiballah'},
     {name: 'Wafae Hamdaoui'},
     {name: 'Yassine Ouardaoui'},
